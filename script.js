@@ -1,0 +1,1 @@
+console.log("Logictive mini app loaded successfully.");

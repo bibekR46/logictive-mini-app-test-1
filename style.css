@@ -1,0 +1,40 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f6f8;
+  color: #333;
+}
+header.hero {
+  background: linear-gradient(135deg, #1D4BA7, #4D7DDE);
+  color: white;
+  padding: 2rem;
+  text-align: center;
+}
+.logo {
+  width: 100px;
+  margin-bottom: 1rem;
+}
+main {
+  padding: 2rem;
+}
+h2 {
+  color: #1D4BA7;
+}
+.metrics {
+  display: flex;
+  gap: 1.5rem;
+}
+.metrics div {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  flex: 1;
+}
+footer {
+  background: #1D4BA7;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}

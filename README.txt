@@ -1,0 +1,1 @@
+Open index.html in your browser or upload the folder to Vercel for hosting.
